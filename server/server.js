@@ -18,17 +18,17 @@ mongoose.connect(process.env.MONGO_URI, {
 .then(() => console.log('✅ MongoDB connected'))
 .catch(err => {
   console.error('❌ MongoDB connection error:', err.message);
-  process.exit(1); // Exit if DB fails
+  process.exit(1);
 });
 
 // Routes
 app.use('/api/score', require('./routes/score'));
 app.use('/api/student', require('./routes/student'));
 
-// Healthcheck (optional for Railway)
+// Healthcheck
 app.get('/health', (req, res) => res.status(200).send('OK'));
 
-// Error Handling Middleware
+// Error Handling
 app.use((err, req, res, next) => {
   console.error('❌ Server error:', err.stack);
   res.status(500).send('Internal Server Error');
