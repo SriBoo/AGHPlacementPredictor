@@ -1,7 +1,0 @@
-providers = ["nodejs"]
-
-[phases.build]
-cmds = ["npm install"]
-
-[phases.start]
-cmds = ["npm start"]
