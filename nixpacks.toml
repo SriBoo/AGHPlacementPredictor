@@ -1,0 +1,8 @@
+[providers]
+nodejs = true
+
+[phases.build]
+cmd = "cd server && npm install"
+
+[phases.start]
+cmd = "npm start"
