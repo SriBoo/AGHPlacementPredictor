@@ -31,7 +31,6 @@ Backend:
 - Express.js
 - MongoDB Atlas
 - Mongoose
-- Railway (deployment)
 
 ---
 
@@ -71,8 +70,7 @@ npm start
 
 ##  Deployment
 
-- Frontend: Vercel  
-- Backend: Railway  
+- Frontend: Vercel 
 - Environment variables are managed via respective dashboards.
 
 ---
